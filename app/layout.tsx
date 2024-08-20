@@ -3,6 +3,7 @@
 import { IBM_Plex_Mono } from "next/font/google";
 import { cn } from "@/lib/utils";
 import "./globals.css";
+import type { Metadata } from "next";
 
 const fontHeading = IBM_Plex_Mono({
   weight: "400",
@@ -17,6 +18,10 @@ const fontBody = IBM_Plex_Mono({
   display: "swap",
   variable: "--font-body",
 });
+
+export const metadata: Metadata = {
+  title: "Joaquín de la Iglesia",
+};
 
 export default function Layout({ children }: any) {
   return (
