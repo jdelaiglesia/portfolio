@@ -5,7 +5,7 @@
  * Documentation: https://v0.dev/docs#integrating-generated-code-into-your-nextjs-app
  */
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
+import Image from "next/image";
 import {
   Card,
   CardHeader,
@@ -26,7 +26,9 @@ export default function Component() {
           prefetch={false}
         >
           <CodeIcon className="h-6 w-6" />
-          <span className="sr-only">Joaquín de la Iglesia's Portfolio</span>
+          <span className="sr-only">
+            Joaquín de la Iglesia&apos;s Portfolio
+          </span>
         </Link>
         <nav className="ml-auto flex gap-4 sm:gap-6">
           <Link
@@ -64,11 +66,12 @@ export default function Component() {
                   Full Stack Developer
                 </h2>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                  I'm a passionate web developer with experience in front-end
-                  and back-end technologies. I enjoy creating attractive and
-                  functional user interfaces using HTML5, CSS3, and JavaScript.
-                  I have worked with frameworks like React and modern tools like
-                  Vite and Next.js to optimize web development.
+                  I&apos;m a passionate web developer with experience in
+                  front-end and back-end technologies. I enjoy creating
+                  attractive and functional user interfaces using HTML5, CSS3,
+                  and JavaScript. I have worked with frameworks like React and
+                  modern tools like Vite and Next.js to optimize web
+                  development.
                 </p>
               </div>
               <div className="flex flex-col gap-2 min-[400px]:flex-row">
@@ -105,8 +108,8 @@ export default function Component() {
                   My Projects
                 </h2>
                 <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  Check out some of the projects I've worked on. From web
-                  applications to mobile apps, I've got a diverse portfolio
+                  Check out some of the projects I&apos;ve worked on. From web
+                  applications to mobile apps, I&apos;ve got a diverse portfolio
                   showcasing my skills.
                 </p>
               </div>
@@ -129,7 +132,7 @@ export default function Component() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <img
+                  <Image
                     src="/projects/egym.png"
                     width="550"
                     height="310"
@@ -166,7 +169,7 @@ export default function Component() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <img
+                  <Image
                     src="/placeholder.svg"
                     width="550"
                     height="310"
@@ -198,7 +201,7 @@ export default function Component() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <img
+                  <Image
                     src="/projects/rickandmorty.gif"
                     width="550"
                     height="310"
@@ -228,7 +231,7 @@ export default function Component() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <img
+                  <Image
                     src="/placeholder.svg"
                     width="550"
                     height="310"
@@ -260,9 +263,9 @@ export default function Component() {
                   My Skills
                 </h2>
                 <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  I have a diverse set of skills that I've developed over the
-                  years, including proficiency in various programming languages,
-                  frameworks, and tools.
+                  I have a diverse set of skills that I&apos;ve developed over
+                  the years, including proficiency in various programming
+                  languages, frameworks, and tools.
                 </p>
               </div>
             </div>
@@ -298,8 +301,8 @@ export default function Component() {
                 </h2>
                 <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   Whether you have a project in mind or just want to chat, feel
-                  free to reach out. I'm always happy to connect with fellow
-                  developers and explore new opportunities.
+                  free to reach out. I&apos;m always happy to connect with
+                  fellow developers and explore new opportunities.
                 </p>
               </div>
               <div className="flex flex-col gap-2 min-[400px]:flex-row">
