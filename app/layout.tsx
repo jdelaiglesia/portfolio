@@ -6,14 +6,14 @@ import "./globals.css";
 import type { Metadata } from "next";
 
 const fontHeading = IBM_Plex_Mono({
-  weight: "400",
+  weight: "500",
   subsets: ["latin"],
   display: "swap",
   variable: "--font-heading",
 });
 
 const fontBody = IBM_Plex_Mono({
-  weight: "200",
+  weight: "400",
   subsets: ["latin"],
   display: "swap",
   variable: "--font-body",
@@ -21,6 +21,8 @@ const fontBody = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: "Joaquín de la Iglesia",
+  description: "Joaquín de la Iglesia's developer portfolio",
+  keywords: ["Joaquín de la Iglesia", "developer portfolio"],
 };
 
 export default function Layout({ children }: any) {
