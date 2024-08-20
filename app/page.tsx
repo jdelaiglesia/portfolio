@@ -1,3 +1,4 @@
+"use client";
 /**
  * v0 by Vercel.
  * @see https://v0.dev/t/kYdabJWqWJi
@@ -13,8 +14,6 @@ import {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
 import { useState } from "react";
 
 export default function Component() {
@@ -51,24 +50,6 @@ export default function Component() {
           >
             Contact
           </Link>
-          <Button variant="ghost" size="icon" className="rounded-full">
-            <img
-              src="/uk-flag.svg"
-              width={24}
-              height={24}
-              alt="UK"
-              style={{ aspectRatio: "24/24", objectFit: "cover" }}
-            />
-          </Button>
-          <Button variant="ghost" size="icon" className="rounded-full">
-            <img
-              src="/es-flag.svg"
-              width={24}
-              height={24}
-              alt="ES"
-              style={{ aspectRatio: "24/24", objectFit: "cover" }}
-            />
-          </Button>
         </nav>
       </header>
       <main className="flex-1">
@@ -93,7 +74,7 @@ export default function Component() {
               <div className="flex flex-col gap-2 min-[400px]:flex-row">
                 <Link
                   href="#projects"
-                  className="inline-flex h-10 items-center justify-center rounded-md bg-primary px-8 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                  className="inline-flex h-10 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
                   prefetch={false}
                 >
                   View Projects
@@ -159,7 +140,7 @@ export default function Component() {
                 <CardFooter>
                   <Link
                     href="https://frontend-pf-three.vercel.app/"
-                    className="inline-flex h-10 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                    className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none"
                     prefetch={false}
                   >
                     View Project
@@ -195,8 +176,8 @@ export default function Component() {
                 </CardContent>
                 <CardFooter>
                   <Link
-                    href="#"
-                    className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                    href="https://google.com.ar"
+                    className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none"
                     prefetch={false}
                   >
                     View Project
@@ -228,7 +209,7 @@ export default function Component() {
                 <CardFooter>
                   <Link
                     href="#"
-                    className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                    className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none"
                     prefetch={false}
                   >
                     View Project
@@ -258,7 +239,7 @@ export default function Component() {
                 <CardFooter>
                   <Link
                     href="#"
-                    className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                    className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none"
                     prefetch={false}
                   >
                     View Project
