@@ -4,6 +4,7 @@ import { IBM_Plex_Mono } from "next/font/google";
 import { cn } from "@/lib/utils";
 import "./globals.css";
 import type { Metadata } from "next";
+import Head from "next/head";
 
 const fontHeading = IBM_Plex_Mono({
   weight: "500",

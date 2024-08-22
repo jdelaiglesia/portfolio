@@ -14,9 +14,34 @@ import {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
-import { useState } from "react";
+import { useEffect } from "react";
 
 export default function Component() {
+  useEffect(() => {
+    const handleSmoothScroll = (event: any) => {
+      event.preventDefault();
+      const targetId = event.currentTarget.getAttribute("href").slice(1);
+      const targetElement = document.getElementById(targetId);
+      if (targetElement) {
+        window.scrollTo({
+          top: targetElement.offsetTop,
+          behavior: "smooth",
+        });
+      }
+    };
+
+    const links = document.querySelectorAll('a[href^="#"]');
+    links.forEach((link) => {
+      link.addEventListener("click", handleSmoothScroll);
+    });
+
+    return () => {
+      links.forEach((link) => {
+        link.removeEventListener("click", handleSmoothScroll);
+      });
+    };
+  }, []);
+
   return (
     <div className="flex flex-col min-h-[100dvh]">
       <header className="px-4 lg:px-6 h-14 flex items-center">
@@ -69,9 +94,8 @@ export default function Component() {
                   I&apos;m a passionate web developer with experience in
                   front-end and back-end technologies. I enjoy creating
                   attractive and functional user interfaces using HTML5, CSS3,
-                  and JavaScript. I have worked with frameworks like React and
-                  modern tools like Vite and Next.js to optimize web
-                  development.
+                  and JavaScript. I have worked with frameworks like React, Vite
+                  and Next.js to achieve better results.
                 </p>
               </div>
               <div className="flex flex-col gap-2 min-[400px]:flex-row">
@@ -173,7 +197,7 @@ export default function Component() {
                 </CardHeader>
                 <CardContent>
                   <Image
-                    src="/placeholder.svg"
+                    src="/projects/pokesearch.png"
                     width="550"
                     height="310"
                     alt="Project 2"
@@ -182,8 +206,8 @@ export default function Component() {
                 </CardContent>
                 <CardFooter>
                   <Link
-                    href="https://google.com.ar"
-                    className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none"
+                    href="/"
+                    className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled"
                     prefetch={false}
                   >
                     View Project
