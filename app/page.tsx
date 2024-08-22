@@ -55,7 +55,7 @@ export default function Component() {
         </nav>
       </header>
       <main className="flex-1">
-        <section className="w-full py-12 md:py-24 lg:py-32 bg-muted">
+        <section className="w-full py-12 md:py-24 lg:py-32 bg-muted flex justify-center">
           <div className="container px-4 md:px-6 grid gap-6 lg:grid-cols-2 lg:gap-12">
             <div className="flex flex-col justify-center space-y-4">
               <div className="space-y-2">
@@ -100,7 +100,10 @@ export default function Component() {
             />
           </div>
         </section>
-        <section id="projects" className="w-full py-12 md:py-24 lg:py-32">
+        <section
+          id="projects"
+          className="w-full py-12 md:py-24 lg:py-32 flex justify-center"
+        >
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
@@ -255,7 +258,7 @@ export default function Component() {
         </section>
         <section
           id="skills"
-          className="w-full py-12 md:py-24 lg:py-32 bg-muted"
+          className="w-full py-12 md:py-24 lg:py-32 bg-muted flex justify-center"
         >
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
@@ -293,7 +296,10 @@ export default function Component() {
             </div>
           </div>
         </section>
-        <section id="contact" className="w-full py-12 md:py-24 lg:py-32">
+        <section
+          id="contact"
+          className="w-full py-12 md:py-24 lg:py-32 flex justify-center"
+        >
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2">
