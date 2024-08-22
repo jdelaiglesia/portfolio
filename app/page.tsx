@@ -206,7 +206,7 @@ export default function Component() {
                     width="550"
                     height="310"
                     alt="Project 2"
-                    className="mx-auto aspect-video overflow-hidden rounded-xl object-cover object-center sm:w-full"
+                    className="mx-auto aspect-video overflow-hidden rounded-xl object-contain object-center sm:w-full"
                   />
                 </CardContent>
                 <CardFooter>
@@ -223,20 +223,21 @@ export default function Component() {
                 <CardHeader>
                   <CardTitle>Pokémon TCG Card Showcase</CardTitle>
                   <CardDescription>
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit.
-                    Saepe quaerat corrupti architecto accusantium deserunt
-                    eveniet natus necessitatibus quo reiciendis! Nobis eveniet
-                    rem, dolore laboriosam facilis maxime nam quibusdam porro.
-                    Maxime!
+                    A web application built with Next.js, designed for fans of
+                    the Pokémon Trading Card Game (TCG) who want to explore
+                    detailed information about various cards, expansions, and
+                    more. The app provides a comprehensive database of Pokémon
+                    cards, allowing users to search, filter, and view in-depth
+                    details about each card and its associated set.
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
                   <Image
-                    src="/placeholder.svg"
+                    src="/projects/pokemontcgapi.png"
                     width="550"
                     height="310"
-                    alt="Project 2"
-                    className="mx-auto aspect-video overflow-hidden rounded-xl object-cover object-center sm:w-full"
+                    alt="Pokémon TCG Card Showcase"
+                    className="mx-auto aspect-video overflow-hidden rounded-xl object-contain object-center sm:w-full"
                   />
                 </CardContent>
                 <CardFooter>
@@ -341,7 +342,7 @@ export default function Component() {
         </p>
         <nav className="sm:ml-auto flex gap-4 sm:gap-6">
           <p className="text-xs text-muted-foreground">
-            Made with ❤️ from Argentina
+            Made with Next.js and ❤️ from Argentina
           </p>
         </nav>
       </footer>
