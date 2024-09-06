@@ -92,7 +92,7 @@ export default function Component() {
             className="rounded-full"
             onClick={() => handleLanguageChange("en")}
           >
-            <img
+            <Image
               src="/uk-flag.svg"
               width={24}
               height={24}
@@ -106,7 +106,7 @@ export default function Component() {
             className="rounded-full"
             onClick={() => handleLanguageChange("es")}
           >
-            <img
+            <Image
               src="/es-flag.svg"
               width={24}
               height={24}
@@ -129,11 +129,11 @@ export default function Component() {
                 </h2>
                 {language === "en" ? (
                   <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                    I'm a passionate web developer with experience in front-end
-                    and back-end technologies. I enjoy creating attractive and
-                    functional user interfaces using HTML5, CSS3, and
-                    JavaScript. I have worked with frameworks like React, Vite
-                    and Next.js to achieve better results.
+                    I&apos;m a passionate web developer with experience in
+                    front-end and back-end technologies. I enjoy creating
+                    attractive and functional user interfaces using HTML5, CSS3,
+                    and JavaScript. I have worked with frameworks like React,
+                    Vite and Next.js to achieve better results.
                   </p>
                 ) : (
                   <p className="max-w-[600px] text-muted-foreground md:text-xl">
@@ -162,7 +162,7 @@ export default function Component() {
                 </Link>
               </div>
             </div>
-            <img
+            <Image
               src="/avatar.jpg"
               width="550"
               height="550"
