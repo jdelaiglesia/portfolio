@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: any) {
   return (
-    <html lang="en">
+    <html lang="en" translate="no">
       <body
         className={cn("antialiased", fontHeading.variable, fontBody.variable)}
       >
