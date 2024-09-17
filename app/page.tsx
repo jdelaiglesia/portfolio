@@ -247,25 +247,25 @@ export default function Component() {
               </Card>
               <Card className="w-full">
                 <CardHeader>
-                  <CardTitle>Rick and Morty Character Showcase</CardTitle>
+                  <CardTitle>Mineseeker</CardTitle>
                   <CardDescription>
                     {language === "en"
-                      ? "This project leverages React and the Rick and Morty API to create an interactive character showcase. Users can browse through a list of characters, filter by name, and view detailed information about each character, including their image, name, species, and status. Vite and Tilt Parallax was used for the frontend, and Express, CORS, Axios, and Morgan for the backend. PostgreSQL was used as database engine."
-                      : "Este proyecto aprovecha React y la API de Rick y Morty para crear un escaparate interactivo de personajes. Los usuarios pueden navegar a través de una lista de personajes, filtrar por nombre y ver información detallada sobre cada personaje, incluyendo su imagen, nombre, especie y estado. Se utilizaron Vite y Tilt Parallax para el frontend, y Express, CORS, Axios y Morgan para el backend. Como motor de base de datos se utilizó PostgreSQL."}
+                      ? "This project was made using React and Next.js. It's a Minesweeper clone, made by Microsoft."
+                      : "Este proyecto fue hecho usando React y Next.js. Es un clon del Buscaminas, hecho por Microsoft."}
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
                   <Image
-                    src="/projects/rickandmorty.gif"
+                    src="/projects/mineseeker.png"
                     width="550"
                     height="310"
-                    alt="Project 2"
+                    alt="Mineseeker"
                     className="mx-auto aspect-video overflow-hidden rounded-xl object-contain object-center sm:w-full"
                   />
                 </CardContent>
                 <CardFooter>
                   <Link
-                    href="#"
+                    href="https://jdelaiglesia.github.io/mineseeker"
                     className="inline-flex h-9 items-center justify-center rounded-md border border-input bg-background px-8 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none"
                     prefetch={false}
                   >
