@@ -16,6 +16,8 @@ import {
   CardFooter,
 } from "@/components/ui/card";
 import { useEffect, useState } from "react";
+import ProficiencyBadge from "@/components/ui/proficiency";
+import WorkExperience from "@/components/ui/work-experience";
 
 export default function Component() {
   const [language, setLanguage] = useState("en");
@@ -78,6 +80,13 @@ export default function Component() {
             prefetch={false}
           >
             {language === "en" ? "Skills" : "Habilidades"}
+          </Link>
+          <Link
+            href="#experience"
+            className="content-center text-sm font-medium hover:underline underline-offset-4"
+            prefetch={false}
+          >
+            {language === "en" ? "Experience" : "Experiencia"}
           </Link>
           <Link
             href="#contact"
@@ -199,6 +208,14 @@ export default function Component() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
+                  <ProficiencyBadge tech="Vite" color="primary" />
+                  <ProficiencyBadge tech="Tailwind CSS" color="primary" />
+                  <ProficiencyBadge tech="DaisyUI" color="primary" />
+                  <ProficiencyBadge tech="Node.js" color="secondary" />
+                  <ProficiencyBadge tech="Express" color="secondary" />
+                  <ProficiencyBadge tech="RESTful API" color="secondary" />
+                  <ProficiencyBadge tech="MongoDB" color="destructive" />
+                  <ProficiencyBadge tech="Scrum" color="muted" />
                   <Image
                     src="/projects/egym.png"
                     width="550"
@@ -227,12 +244,17 @@ export default function Component() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
+                  <ProficiencyBadge tech="Vite" color="primary" />
+                  <ProficiencyBadge tech="RESTful API" color="secondary" />
+                  <ProficiencyBadge tech="Node.js" color="secondary" />
+                  <ProficiencyBadge tech="Express" color="secondary" />
+                  <ProficiencyBadge tech="PostgreSQL" color="destructive" />
                   <Image
                     src="/projects/pokesearch.png"
                     width="550"
                     height="310"
-                    alt="Project 2"
-                    className="mx-auto aspect-video overflow-hidden rounded-xl object-cover object-center sm:w-full"
+                    alt="Pokesearch"
+                    className="mx-auto aspect-video overflow-hidden rounded-xl object-contain object-center sm:w-full"
                   />
                 </CardContent>
                 <CardFooter>
@@ -320,8 +342,57 @@ export default function Component() {
           </div>
         </section>
         <section
-          id="contact"
+          id="experience"
           className="w-full py-12 md:py-24 lg:py-32 flex justify-center"
+        >
+          <div className="container px-4 md:px-6">
+            <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+              <div className="space-y-2">
+                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+                  {language === "en" ? "My Work Experience" : "Mi Experiencia Laboral"}
+                </h2>
+                <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+                  {language === "en"
+                    ? "Here's a overview of my professional journey and the companies I've worked with."
+                    : "Acá hay un resumen de mi trayectoria profesional y las empresas con las que he trabajado."}
+                </p>
+              </div>
+            </div>
+            <div className="max-w-4xl mx-auto space-y-6">
+              <WorkExperience
+                company="Ingenes"
+                position={language === "en" ? "Node.js Developer" : "Desarrollador Node.js"}
+                period="12/2024 - Present"
+                description={
+                  language === "en"
+                    ? "I developed and maintained modern web applications using a variety of technologies. I provided support and enhancements to internal systems, ensuring their optimal performance and adaptability to changing business needs."
+                    : "Desarrollé y mantuve aplicaciones web modernas utilizando diversas tecnologías. Brindé soporte y mejoras a sistemas internos, asegurando su óptimo funcionamiento y adaptabilidad a las necesidades cambiantes del negocio."
+                }
+                logo="/companies/ingenes.webp"
+                logoPosition="left"
+                companyUrl="https://www.ingenes.com"
+                technologies={["Vue", "Node.js", "SQL Server", "ASP", "Postman", "Linux", "Git"]}
+              />
+              <WorkExperience
+                company="DASCalendar"
+                position={language === "en" ? "Intern Developer" : "Desarrollador Pasante"}
+                period="01/2024 - 03/2024"
+                description={
+                  language === "en"
+                    ? "I collaborated in the construction of complete web solutions from the frontend to the backend, working with modern technologies and agile methodologies."
+                    : "Colaboré en la construcción de soluciones web completas desde el frontend hasta el backend, trabajando con tecnologías modernas y metodologías ágiles."
+                }
+                logo="/companies/dascalendar.jpg"
+                logoPosition="right"
+                companyUrl="https://www.descubre.vc/dascalendar"
+                technologies={["Node.js", "Express", "MongoDB", "PHP", "Bootstrap"]}
+              />
+            </div>
+          </div>
+        </section>
+        <section
+          id="contact"
+          className="w-full py-12 md:py-24 lg:py-32 flex bg-muted justify-center"
         >
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
