@@ -21,6 +21,7 @@ import WorkExperience from "@/components/ui/work-experience";
 
 export default function Component() {
   const [language, setLanguage] = useState("en");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const handleLanguageChange = (lang: string) => {
     setLanguage(lang);
@@ -53,7 +54,7 @@ export default function Component() {
 
   return (
     <div className="flex flex-col min-h-[100dvh]">
-      <header className="px-4 lg:px-6 h-14 flex items-center">
+      <header className="px-4 lg:px-6 h-14 flex items-center sticky top-0 z-50 bg-background border-b">
         <Link
           href="#"
           className="flex items-center justify-center"
@@ -66,7 +67,9 @@ export default function Component() {
               : "Portfolio de Joaquín de la Iglesia"}
           </span>
         </Link>
-        <nav className="ml-auto flex gap-4 sm:gap-6">
+
+        {/* Desktop nav */}
+        <nav className="ml-auto hidden sm:flex items-center gap-4 sm:gap-6">
           <Link
             href="#projects"
             className="content-center text-sm font-medium hover:underline underline-offset-4"
@@ -124,7 +127,89 @@ export default function Component() {
             />
           </Button>
         </nav>
+
+        {/* Mobile controls */}
+        <div className="ml-auto flex sm:hidden items-center gap-1">
+          <Button
+            variant="ghost"
+            size="icon"
+            className="rounded-full"
+            onClick={() => handleLanguageChange("en")}
+          >
+            <Image
+              src="/uk-flag.svg"
+              width={24}
+              height={24}
+              alt="UK"
+              style={{ aspectRatio: "24/24", objectFit: "cover" }}
+            />
+          </Button>
+          <Button
+            variant="ghost"
+            size="icon"
+            className="rounded-full"
+            onClick={() => handleLanguageChange("es")}
+          >
+            <Image
+              src="/es-flag.svg"
+              width={24}
+              height={24}
+              alt="ES"
+              style={{ aspectRatio: "24/24", objectFit: "cover" }}
+            />
+          </Button>
+          <Button
+            variant="ghost"
+            size="icon"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+          >
+            {mobileMenuOpen ? (
+              <XIcon className="h-5 w-5" />
+            ) : (
+              <MenuIcon className="h-5 w-5" />
+            )}
+          </Button>
+        </div>
       </header>
+
+      {/* Mobile dropdown menu */}
+      {mobileMenuOpen && (
+        <div className="sm:hidden sticky top-14 z-40 bg-background border-b flex flex-col py-3 px-4 gap-4">
+          <Link
+            href="#projects"
+            className="text-sm font-medium hover:underline underline-offset-4"
+            prefetch={false}
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            {language === "en" ? "Projects" : "Proyectos"}
+          </Link>
+          <Link
+            href="#skills"
+            className="text-sm font-medium hover:underline underline-offset-4"
+            prefetch={false}
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            {language === "en" ? "Skills" : "Habilidades"}
+          </Link>
+          <Link
+            href="#experience"
+            className="text-sm font-medium hover:underline underline-offset-4"
+            prefetch={false}
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            {language === "en" ? "Experience" : "Experiencia"}
+          </Link>
+          <Link
+            href="#contact"
+            className="text-sm font-medium hover:underline underline-offset-4"
+            prefetch={false}
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            {language === "en" ? "Contact" : "Contacto"}
+          </Link>
+        </div>
+      )}
       <main className="flex-1">
         <section className="w-full py-12 md:py-24 lg:py-32 bg-muted flex justify-center">
           <div className="container px-4 md:px-6 grid gap-6 lg:grid-cols-2 lg:gap-12">
@@ -453,6 +538,47 @@ export default function Component() {
         </nav>
       </footer>
     </div>
+  );
+}
+
+function MenuIcon(props: any) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <line x1="4" x2="20" y1="6" y2="6" />
+      <line x1="4" x2="20" y1="12" y2="12" />
+      <line x1="4" x2="20" y1="18" y2="18" />
+    </svg>
+  );
+}
+
+function XIcon(props: any) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+    </svg>
   );
 }
 
